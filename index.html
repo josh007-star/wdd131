@@ -1,182 +1,141 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="WDD 131 – Dynamic Web Fundamentals by Joshua Salami. Learn about my background, interests, Nigeria, and web development journey.">
-
-    <meta name="author" content="Joshua Salami">
-
-    <title>WDD 131 – Dynamic Web Fundamentals – Joshua Salami</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="styles/base.css">
-
-    <script src="scripts/getdates.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Nigerian football, the Super Eagles, memorable moments, and the players who inspire fans across the country.">
+  <meta name="author" content="Joshua Salami">
+  <meta name="theme-color" content="#063b2b">
+  <title>Nigerian Football Hub | Home</title>
+  <link rel="icon" href="images/nigeria-crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/main.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nigerian Football Hub home">
+        <img src="images/nigeria-crest.svg" alt="" width="42" height="42">
+        <span>Nigerian <strong>Football Hub</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="players.html">Players</a>
+        <a href="achievements.html">Achievements</a>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <span id="course-title">WDD 131 – Dynamic Web Fundamentals</span>
-
-        <nav aria-label="Main navigation">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-            <a href="https://byupw.instructure.com/" target="_blank" rel="noopener noreferrer">Canvas</a>
-
-            <a href="https://www.churchofjesuschrist.org/study/scriptures" target="_blank" rel="noopener noreferrer">Scripture</a>
-
-            <a href="#final-project">Final Project</a>
-
-            <a href="#web-dev-resources">Web Dev Resources</a>
-        </nav>
-    </header>
-
-    <main>
-        <h1>Joshua Salami</h1>
-
-        <div class="card-grid">
-
-            <!-- About Me Card -->
-            <section class="card about-card">
-
-                <h2>About Me</h2>
-
-                <div class="about-content">
-
-                    <p>
-                        Hello! My name is Joshua Salami. I am a student
-                        learning web development and programming. I enjoy
-                        exploring technology, creating digital content,
-                        and developing new skills. My goal is to improve
-                        my knowledge of HTML, CSS, and JavaScript while
-                        building useful and creative websites.
-                    </p>
-
-                    <img
-                        src="images/about-me.webp"
-                        alt="A portrait of Joshua Salami"
-                        width="180"
-                        height="180"
-                    >
-
-                </div>
-
-                <h3>My Country: Nigeria</h3>
-
-                <div class="country-content">
-
-                    <figure>
-                        <img
-                            src="images/nigeria.webp"
-                            alt="A Nigerian landscape"
-                            width="240"
-                            height="135"
-                        >
-
-                        <figcaption>A view of Nigeria</figcaption>
-                    </figure>
-
-                    <p>
-                        Nigeria is a country in West Africa known for its
-                        cultural diversity, lively cities, music, food,
-                        and natural beauty. Its capital city is Abuja,
-                        and Lagos is one of its major commercial centres.
-                        Nigeria is home to many languages and traditions.
-                    </p>
-
-                </div>
-
-                <h3>My Interests</h3>
-
-                <p>
-                    I enjoy football, video editing, creative projects,
-                    and learning how websites work. I look forward to
-                    applying what I learn in this course.
-                </p>
-
-            </section>
-
-            <!-- Web Dev Resources Card -->
-            <section class="card resources-card" id="web-dev-resources">
-
-                <h2>Web Dev Resources</h2>
-
-                <p>
-                    These websites are useful resources for learning
-                    web development and improving my programming skills.
-                </p>
-
-                <ul>
-                    <li>
-                        <a href="https://developer.mozilla.org/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            MDN Web Docs
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.w3schools.com/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            W3Schools
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://css-tricks.com/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            CSS-Tricks
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://github.com/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.freecodecamp.org/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            freeCodeCamp
-                        </a>
-                    </li>
-                </ul>
-
-            </section>
-
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Pride. Passion. Football.</p>
+        <h1>Celebrating the beautiful game in <span>Nigeria</span></h1>
+        <p>From the roar of the Super Eagles to the talents inspiring a new generation, explore the stories that make Nigerian football special.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="achievements.html">Explore our history</a>
+          <a class="button button-outline" href="players.html">Meet the players</a>
         </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a football on a green pitch with Nigerian colours">
+        <div class="stadium-light light-one"></div>
+        <div class="stadium-light light-two"></div>
+        <div class="football">⚽</div>
+        <div class="pitch-line"></div>
+        <p>ONE NATION. ONE GAME.</p>
+      </div>
+    </section>
 
-        <!-- Final Project placeholder -->
-        <p id="final-project" class="final-project">
-            Final Project: My project link will be added here later.
-        </p>
+    <section class="section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">Welcome to the hub</p>
+        <h2>A game that brings us together</h2>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>Football is more than a sport in Nigeria. It is a shared language that connects communities, fills streets with conversation, and gives young people something to dream about.</p>
+          <p>The men's senior national team, known as the <strong>Super Eagles</strong>, has represented Nigeria in major international competitions for decades. Nigerian football also has a rich youth and women's game, with national teams that have made their mark around the world.</p>
+          <a class="text-link" href="achievements.html">Discover important milestones →</a>
+        </div>
+        <aside class="fact-card">
+          <span class="fact-number">3</span>
+          <h3>AFCON titles</h3>
+          <p>Nigeria's men's senior team won the Africa Cup of Nations in 1980, 1994 and 2013.</p>
+          <span class="fact-source">Source: CAF AFCON media guide</span>
+        </aside>
+      </div>
+    </section>
 
-    </main>
+    <section class="section dark-section">
+      <div class="section-heading">
+        <p class="eyebrow">The national team</p>
+        <h2>Meet the Super Eagles</h2>
+        <p>The Super Eagles are one of Africa's best-known national teams. Their history includes continental triumphs, memorable World Cup performances and a famous Olympic victory.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🦅</span>
+          <h3>A proud identity</h3>
+          <p>The nickname reflects the eagle on Nigeria's national football identity and the team's ambition to compete at the highest level.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🌍</span>
+          <h3>Global experience</h3>
+          <p>Nigeria has appeared at six men's FIFA World Cups, with its best finish being the Round of 16.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🏆</span>
+          <h3>Historic champions</h3>
+          <p>The team won the AFCON on home soil in 1980, then added titles in 1994 and 2013.</p>
+        </article>
+      </div>
+    </section>
 
-    <footer>
-        <p>
-            &copy; <span id="currentyear"></span> |
-            Joshua Salami | Nigeria
-        </p>
+    <section class="section form-section" id="favourite">
+      <div class="form-copy">
+        <p class="eyebrow">Join the conversation</p>
+        <h2>Who is your favourite Nigerian footballer?</h2>
+        <p>Every fan has a player whose performances they remember. Share your choice and tell us why that player stands out to you.</p>
+        <div class="saved-note" id="saved-note" aria-live="polite">Your submitted favourite will be saved on this device.</div>
+      </div>
+      <form class="fan-form" id="fan-form">
+        <div class="form-field">
+          <label for="fan-name">Your name</label>
+          <input id="fan-name" name="fanName" type="text" autocomplete="name" maxlength="50" required>
+        </div>
+        <div class="form-field">
+          <label for="favourite-player">Favourite Nigerian player</label>
+          <input id="favourite-player" name="favouritePlayer" type="text" maxlength="60" placeholder="For example, Asisat Oshoala" required>
+        </div>
+        <div class="form-field">
+          <label for="player-reason">Why is this player your favourite?</label>
+          <textarea id="player-reason" name="reason" rows="4" maxlength="250" required></textarea>
+        </div>
+        <button class="button button-primary submit-button" type="submit">Submit my choice</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
 
-        <p id="lastModified"></p>
-    </footer>
+    <section class="section fan-favourites" id="fan-favourites" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">Fan community</p>
+        <h2>Recently shared favourites</h2>
+      </div>
+      <ul class="favourite-list" id="favourite-list"></ul>
+      <button class="button button-outline dark-outline" id="clear-favourites" type="button">Clear saved choices on this device</button>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="current-year"></span> Nigerian Football Hub | Created by Joshua Salami</p>
+      <div class="footer-links">
+        <a href="references.html">References</a>
+        <a href="#main-content">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
-
