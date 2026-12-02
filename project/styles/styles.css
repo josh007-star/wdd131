@@ -676,3 +676,369 @@ button:focus-visible {
         height: 270px;
     }
 }
+
+/* =========================================
+   PLAYERS AND ACHIEVEMENTS PAGE STYLES
+========================================= */
+
+/* PAGE BANNER */
+.page-banner {
+    background: var(--primary);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.page-banner h1 {
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 18px;
+}
+
+.page-banner p:not(.eyebrow) {
+    color: #d2e1d8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.page-banner .eyebrow {
+    color: var(--secondary);
+}
+
+/* PLAYER FILTERS */
+.player-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-button {
+    padding: 10px 20px;
+    border: 1px solid var(--primary);
+    border-radius: 25px;
+    background: var(--white);
+    color: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.player-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.profile-card {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.profile-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+}
+
+.profile-content {
+    padding: 22px;
+}
+
+.profile-content h2 {
+    color: var(--primary);
+    font-size: 1.25rem;
+    margin: 7px 0 12px;
+}
+
+.profile-content p {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.profile-content strong {
+    color: var(--primary);
+}
+
+.players-message {
+    background: var(--primary);
+    text-align: center;
+}
+
+.players-message h2 {
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.players-message p {
+    color: #d2e1d8;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+/* ACHIEVEMENTS PAGE */
+.achievements-intro {
+    max-width: 850px;
+    text-align: center;
+}
+
+.achievements-intro > p {
+    margin: 15px auto;
+}
+
+.trophy-section {
+    background: var(--white);
+}
+
+.trophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.trophy-card {
+    padding: 30px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.trophy-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.trophy-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.trophy-card p {
+    font-size: 0.95rem;
+}
+
+/* OLYMPIC SECTION */
+.olympic-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.olympic-content h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.olympic-content p {
+    margin-bottom: 15px;
+}
+
+.olympic-highlight {
+    padding: 35px;
+    background: var(--primary);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.olympic-year {
+    display: block;
+    color: var(--secondary);
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+.olympic-medal {
+    display: block;
+    font-size: 5rem;
+    margin: 15px;
+}
+
+.olympic-highlight h3 {
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.olympic-highlight p {
+    color: #d2e1d8;
+}
+
+/* WORLD CUP SECTION */
+.worldcup-section {
+    background: var(--white);
+}
+
+.worldcup-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.worldcup-stat {
+    padding: 30px;
+    background: var(--background);
+    border-radius: var(--radius);
+    border-top: 5px solid var(--primary-light);
+}
+
+.worldcup-stat span {
+    color: var(--primary-light);
+    font-size: 2.4rem;
+    font-weight: 800;
+}
+
+.worldcup-stat h3 {
+    color: var(--primary);
+    font-size: 1.1rem;
+    margin: 12px 0;
+}
+
+/* YOUTH FOOTBALL */
+.youth-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.youth-icon {
+    font-size: 3.5rem;
+}
+
+.youth-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* WOMEN'S FOOTBALL */
+.women-section {
+    background: var(--primary);
+}
+
+.women-section .section-heading h2 {
+    color: var(--white);
+}
+
+.women-section .eyebrow {
+    color: var(--secondary);
+}
+
+.women-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.women-highlight {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.women-icon {
+    font-size: 3rem;
+}
+
+.women-highlight h3 {
+    color: var(--secondary);
+    margin: 15px 0;
+}
+
+.women-highlight p,
+.women-details p {
+    color: #d2e1d8;
+}
+
+.women-details h3 {
+    color: var(--secondary);
+    margin: 15px 0 8px;
+}
+
+/* CLOSING SECTION */
+.closing-section {
+    text-align: center;
+}
+
+.closing-section h2 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.closing-section > p:not(.eyebrow) {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* HIDDEN FILTERED PLAYER CARDS */
+.profile-card.hidden {
+    display: none;
+}
+
+/* TABLET AND MOBILE */
+@media screen and (max-width: 950px) {
+    .player-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .trophy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .olympic-content {
+        grid-template-columns: 1fr;
+    }
+
+    .women-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .page-banner {
+        padding: 60px 0;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card img {
+        height: 300px;
+        min-height: 0;
+    }
+
+    .worldcup-content {
+        grid-template-columns: 1fr;
+    }
+
+    .youth-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .olympic-highlight {
+        padding: 25px;
+    }
+}
