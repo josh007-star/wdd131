@@ -1,357 +1,141 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover Nigerian football, celebrate the Super Eagles and Super Falcons, meet legendary players, and explore Nigeria's greatest football achievements.">
-    <meta name="author" content="Joshua Salami">
-    <meta name="keywords" content="Nigerian football, Super Eagles, Super Falcons, Nigerian football players, football history">
-
-    <title>Nigerian Football Hub | Celebrating Nigerian Football</title>
-
-    <link rel="stylesheet" href="styles/style.css">
-    <script src="scripts/main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Nigerian football, the Super Eagles, memorable moments, and the players who inspire fans across the country.">
+  <meta name="author" content="Joshua Salami">
+  <meta name="theme-color" content="#063b2b">
+  <title>Nigerian Football Hub | Home</title>
+  <link rel="icon" href="images/nigeria-crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/main.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <div class="header-container">
-            <a href="index.html" class="logo">NIGERIA<span>⚽</span></a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nigerian Football Hub home">
+        <img src="images/nigeria-crest.svg" alt="" width="42" height="42">
+        <span>Nigerian <strong>Football Hub</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="players.html">Players</a>
+        <a href="achievements.html">Achievements</a>
+      </nav>
+    </div>
+  </header>
 
-            <button class="menu-toggle" aria-label="Open navigation menu"
-                aria-expanded="false">
-                ☰
-            </button>
-
-            <nav class="navigation" aria-label="Main navigation">
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="players.html">Players</a></li>
-                    <li><a href="achievements.html">Achievements</a></li>
-                    <li><a href="references.html">References</a></li>
-                </ul>
-            </nav>
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Pride. Passion. Football.</p>
+        <h1>Celebrating the beautiful game in <span>Nigeria</span></h1>
+        <p>From the roar of the Super Eagles to the talents inspiring a new generation, explore the stories that make Nigerian football special.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="achievements.html">Explore our history</a>
+          <a class="button button-outline" href="players.html">Meet the players</a>
         </div>
-    </header>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a football on a green pitch with Nigerian colours">
+        <div class="stadium-light light-one"></div>
+        <div class="stadium-light light-two"></div>
+        <div class="football">⚽</div>
+        <div class="pitch-line"></div>
+        <p>ONE NATION. ONE GAME.</p>
+      </div>
+    </section>
 
-    <main>
-        <!-- HERO SECTION -->
-        <section class="hero">
-            <div class="hero-content">
-                <p class="eyebrow">THE HOME OF NIGERIAN FOOTBALL</p>
-
-                <h1>Celebrating the Beautiful Game in Nigeria</h1>
-
-                <p>
-                    From unforgettable football legends to today's rising stars,
-                    discover the passion, history, and achievements that make
-                    Nigerian football special.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="players.html" class="btn btn-primary">Meet the Players</a>
-                    <a href="achievements.html" class="btn btn-secondary">Explore Achievements</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- INTRODUCTION -->
-        <section class="intro section-container">
-            <div class="section-heading">
-                <p class="eyebrow">WELCOME TO THE HUB</p>
-                <h2>Football Is More Than a Game</h2>
-            </div>
-
-            <p>
-                Football is one of Nigeria's most loved sports. It brings
-                people together, creates unforgettable memories, and gives
-                young talents the opportunity to represent their country.
-                Nigerian teams have made their mark through exciting
-                performances, determination, and memorable victories.
-            </p>
-
-            <p>
-                Nigerian Football Hub celebrates the players, teams, and
-                moments that have helped shape the country's football story.
-                Whether you support the Super Eagles, the Super Falcons,
-                or Nigerian football legends, there is something here for you.
-            </p>
-        </section>
-
-        <!-- NATIONAL TEAMS -->
-        <section class="teams-section">
-            <div class="section-container">
-                <div class="section-heading">
-                    <p class="eyebrow">OUR NATIONAL TEAMS</p>
-                    <h2>Representing the Green and White</h2>
-                    <p>
-                        Nigerian football is represented by national teams
-                        that compete on the African and international stages.
-                    </p>
-                </div>
-
-                <div class="team-grid">
-                    <article class="team-card">
-                        <div class="team-icon" aria-hidden="true">🦅</div>
-                        <h3>Super Eagles</h3>
-                        <p>
-                            Nigeria's men's senior national team is known for
-                            its attacking football, talented players, and
-                            three Africa Cup of Nations titles.
-                        </p>
-                    </article>
-
-                    <article class="team-card">
-                        <div class="team-icon" aria-hidden="true">🦅</div>
-                        <h3>Super Falcons</h3>
-                        <p>
-                            Nigeria's women's senior national team has a
-                            remarkable history in African women's football
-                            and has appeared at every FIFA Women's World Cup
-                            through the 2023 edition.
-                        </p>
-                    </article>
-
-                    <article class="team-card">
-                        <div class="team-icon" aria-hidden="true">🌟</div>
-                        <h3>Golden Eaglets</h3>
-                        <p>
-                            Nigeria's youth teams have developed talented
-                            players and achieved international success,
-                            including five FIFA U-17 World Cup titles.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- FEATURED PLAYERS -->
-        <section class="featured-section section-container">
-            <div class="section-heading">
-                <p class="eyebrow">OUR FOOTBALL STARS</p>
-                <h2>Meet Some Nigerian Legends and Stars</h2>
-                <p>
-                    Discover some of the footballers who have represented
-                    Nigeria and inspired fans around the world.
-                </p>
-            </div>
-
-            <div class="player-grid">
-                <article class="player-card">
-                    <img src="images/victor-osimhen.webp"
-                        alt="Portrait of Nigerian footballer Victor Osimhen"
-                        width="400" height="450" loading="lazy">
-
-                    <div class="player-info">
-                        <h3>Victor Osimhen</h3>
-                        <p class="player-position">Forward</p>
-                        <p>
-                            Known for his speed, strength, movement, and
-                            goal-scoring ability.
-                        </p>
-                        <a href="players.html#osimhen">Read Biography →</a>
-                    </div>
-                </article>
-
-                <article class="player-card">
-                    <img src="images/jay-jay-okocha.webp"
-                        alt="Portrait of Nigerian football legend Jay-Jay Okocha"
-                        width="400" height="450" loading="lazy">
-
-                    <div class="player-info">
-                        <h3>Jay-Jay Okocha</h3>
-                        <p class="player-position">Attacking Midfielder</p>
-                        <p>
-                            Remembered for his creativity, amazing dribbling,
-                            and technical skills.
-                        </p>
-                        <a href="players.html#okocha">Read Biography →</a>
-                    </div>
-                </article>
-
-                <article class="player-card">
-                    <img src="images/asisat-oshoala.webp"
-                        alt="Portrait of Nigerian footballer Asisat Oshoala"
-                        width="400" height="450" loading="lazy">
-
-                    <div class="player-info">
-                        <h3>Asisat Oshoala</h3>
-                        <p class="player-position">Forward</p>
-                        <p>
-                            One of Nigeria's most celebrated women's
-                            footballers, known for her achievements and
-                            goal-scoring ability.
-                        </p>
-                        <a href="players.html#oshoala">Read Biography →</a>
-                    </div>
-                </article>
-
-                <article class="player-card">
-                    <img src="images/nwankwo-kanu.webp"
-                        alt="Portrait of Nigerian football legend Nwankwo Kanu"
-                        width="400" height="450" loading="lazy">
-
-                    <div class="player-info">
-                        <h3>Nwankwo Kanu</h3>
-                        <p class="player-position">Forward</p>
-                        <p>
-                            An Olympic gold medallist celebrated for his
-                            technique, intelligence, and memorable goals.
-                        </p>
-                        <a href="players.html#kanu">Read Biography →</a>
-                    </div>
-                </article>
-            </div>
-
-            <div class="center-button">
-                <a href="players.html" class="btn btn-primary">View All Players</a>
-            </div>
-        </section>
-
-        <!-- ACHIEVEMENTS -->
-        <section class="achievements-section">
-            <div class="section-container">
-                <div class="section-heading">
-                    <p class="eyebrow">OUR HISTORY</p>
-                    <h2>Moments That Made History</h2>
-                    <p>
-                        Nigerian football has produced historic victories
-                        and achievements that continue to inspire generations.
-                    </p>
-                </div>
-
-                <div class="achievement-grid">
-                    <article class="achievement-card">
-                        <span class="achievement-number">1980</span>
-                        <h3>First AFCON Title</h3>
-                        <p>
-                            Nigeria won its first Africa Cup of Nations
-                            championship by defeating Algeria 3–0 in the final.
-                        </p>
-                    </article>
-
-                    <article class="achievement-card">
-                        <span class="achievement-number">1994</span>
-                        <h3>Second AFCON Title</h3>
-                        <p>
-                            The Super Eagles defeated Zambia 2–1 to win
-                            their second Africa Cup of Nations title.
-                        </p>
-                    </article>
-
-                    <article class="achievement-card">
-                        <span class="achievement-number">1996</span>
-                        <h3>Olympic Gold</h3>
-                        <p>
-                            Nigeria defeated Argentina 3–2 in the final
-                            to become the first African country to win
-                            Olympic men's football gold.
-                        </p>
-                    </article>
-
-                    <article class="achievement-card">
-                        <span class="achievement-number">2013</span>
-                        <h3>Third AFCON Title</h3>
-                        <p>
-                            Nigeria defeated Burkina Faso 1–0 to lift
-                            its third Africa Cup of Nations trophy.
-                        </p>
-                    </article>
-                </div>
-
-                <div class="center-button">
-                    <a href="achievements.html" class="btn btn-light">
-                        Discover More Achievements
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAN FORM -->
-        <section class="fan-section section-container">
-            <div class="fan-intro">
-                <p class="eyebrow">JOIN THE CONVERSATION</p>
-                <h2>Who Is Your Favourite Nigerian Footballer?</h2>
-                <p>
-                    Every football fan has a favourite player. Tell us who
-                    inspires you and why you admire that player.
-                </p>
-            </div>
-
-            <form id="fan-form" class="fan-form">
-                <div class="form-group">
-                    <label for="fan-name">Your Name</label>
-                    <input type="text" id="fan-name" name="fan-name"
-                        placeholder="Enter your name" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="favourite-player">Favourite Nigerian Footballer</label>
-                    <select id="favourite-player" name="favourite-player" required>
-                        <option value="">Select a player</option>
-                        <option value="Victor Osimhen">Victor Osimhen</option>
-                        <option value="Jay-Jay Okocha">Jay-Jay Okocha</option>
-                        <option value="Asisat Oshoala">Asisat Oshoala</option>
-                        <option value="Nwankwo Kanu">Nwankwo Kanu</option>
-                        <option value="Wilfred Ndidi">Wilfred Ndidi</option>
-                        <option value="Alex Iwobi">Alex Iwobi</option>
-                        <option value="Ademola Lookman">Ademola Lookman</option>
-                        <option value="Rashidi Yekini">Rashidi Yekini</option>
-                        <option value="Other">Other</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="fan-reason">Why Is This Player Your Favourite?</label>
-                    <textarea id="fan-reason" name="fan-reason"
-                        rows="5" placeholder="Share your reason..."
-                        required></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary">
-                    Submit My Favourite Player
-                </button>
-
-                <p id="form-message" class="form-message" aria-live="polite"></p>
-            </form>
-
-            <div id="fan-results" class="fan-results">
-                <h3>Football Fans' Choices</h3>
-                <p id="fan-count">No fan submissions yet.</p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="logo">NIGERIA<span>⚽</span></a>
-                <p>Celebrating the passion and history of Nigerian football.</p>
-            </div>
-
-            <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="index.html">Home</a>
-                <a href="players.html">Players</a>
-                <a href="achievements.html">Achievements</a>
-                <a href="references.html">References</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>About This Website</h3>
-                <p>A WDD 131 final project about Nigerian football.</p>
-                <p>Created by Joshua Salami.</p>
-            </div>
+    <section class="section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">Welcome to the hub</p>
+        <h2>A game that brings us together</h2>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>Football is more than a sport in Nigeria. It is a shared language that connects communities, fills streets with conversation, and gives young people something to dream about.</p>
+          <p>The men's senior national team, known as the <strong>Super Eagles</strong>, has represented Nigeria in major international competitions for decades. Nigerian football also has a rich youth and women's game, with national teams that have made their mark around the world.</p>
+          <a class="text-link" href="achievements.html">Discover important milestones →</a>
         </div>
+        <aside class="fact-card">
+          <span class="fact-number">3</span>
+          <h3>AFCON titles</h3>
+          <p>Nigeria's men's senior team won the Africa Cup of Nations in 1980, 1994 and 2013.</p>
+          <span class="fact-source">Source: CAF AFCON media guide</span>
+        </aside>
+      </div>
+    </section>
 
-        <div class="footer-bottom">
-            <p>
-                &copy; <span id="currentyear"></span> Nigerian Football Hub |
-                Joshua Salami | Nigeria
-            </p>
-            <p>Last Modified: <span id="lastModified"></span></p>
+    <section class="section dark-section">
+      <div class="section-heading">
+        <p class="eyebrow">The national team</p>
+        <h2>Meet the Super Eagles</h2>
+        <p>The Super Eagles are one of Africa's best-known national teams. Their history includes continental triumphs, memorable World Cup performances and a famous Olympic victory.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🦅</span>
+          <h3>A proud identity</h3>
+          <p>The nickname reflects the eagle on Nigeria's national football identity and the team's ambition to compete at the highest level.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🌍</span>
+          <h3>Global experience</h3>
+          <p>Nigeria has appeared at six men's FIFA World Cups, with its best finish being the Round of 16.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🏆</span>
+          <h3>Historic champions</h3>
+          <p>The team won the AFCON on home soil in 1980, then added titles in 1994 and 2013.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section form-section" id="favourite">
+      <div class="form-copy">
+        <p class="eyebrow">Join the conversation</p>
+        <h2>Who is your favourite Nigerian footballer?</h2>
+        <p>Every fan has a player whose performances they remember. Share your choice and tell us why that player stands out to you.</p>
+        <div class="saved-note" id="saved-note" aria-live="polite">Your submitted favourite will be saved on this device.</div>
+      </div>
+      <form class="fan-form" id="fan-form">
+        <div class="form-field">
+          <label for="fan-name">Your name</label>
+          <input id="fan-name" name="fanName" type="text" autocomplete="name" maxlength="50" required>
         </div>
-    </footer>
+        <div class="form-field">
+          <label for="favourite-player">Favourite Nigerian player</label>
+          <input id="favourite-player" name="favouritePlayer" type="text" maxlength="60" placeholder="For example, Asisat Oshoala" required>
+        </div>
+        <div class="form-field">
+          <label for="player-reason">Why is this player your favourite?</label>
+          <textarea id="player-reason" name="reason" rows="4" maxlength="250" required></textarea>
+        </div>
+        <button class="button button-primary submit-button" type="submit">Submit my choice</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section fan-favourites" id="fan-favourites" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">Fan community</p>
+        <h2>Recently shared favourites</h2>
+      </div>
+      <ul class="favourite-list" id="favourite-list"></ul>
+      <button class="button button-outline dark-outline" id="clear-favourites" type="button">Clear saved choices on this device</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="current-year"></span> Nigerian Football Hub | Created by Joshua Salami</p>
+      <div class="footer-links">
+        <a href="references.html">References</a>
+        <a href="#main-content">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
