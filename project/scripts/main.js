@@ -7,80 +7,94 @@
 
 // MOBILE NAVIGATION
 const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.navigation');
+const navigation = document.querySelector('.primary-nav');
 
 if (menuButton && navigation) {
     menuButton.addEventListener('click', () => {
         const isOpen = navigation.classList.toggle('open');
 
-        menuButton.setAttribute('aria-expanded', `${isOpen}`);
+        menuButton.setAttribute('aria-expanded', String(isOpen));
         menuButton.textContent = isOpen ? '✕' : '☰';
     });
 }
 
 // FOOTER DATE INFORMATION
-const currentYear = document.querySelector('#currentyear');
+const currentYear =
+    document.querySelector('#current-year') ||
+    document.querySelector('#currentyear');
+
 const lastModified = document.querySelector('#lastModified');
 
 if (currentYear) {
-    currentYear.textContent = `${new Date().getFullYear()}`;
+    currentYear.textContent = String(new Date().getFullYear());
 }
 
 if (lastModified) {
-    lastModified.textContent = `${document.lastModified}`;
+    lastModified.textContent = document.lastModified;
 }
 
 // FOOTBALL PLAYER DATA
 const featuredPlayers = [
-    { name: 'Victor Osimhen', position: 'forward', country: 'Nigeria' },
-    { name: 'Jay-Jay Okocha', position: 'midfielder', country: 'Nigeria' },
-    { name: 'Asisat Oshoala', position: 'forward', country: 'Nigeria' },
-    { name: 'Nwankwo Kanu', position: 'forward', country: 'Nigeria' },
-    { name: 'Wilfred Ndidi', position: 'midfielder', country: 'Nigeria' },
-    { name: 'Alex Iwobi', position: 'midfielder', country: 'Nigeria' },
-    { name: 'Ademola Lookman', position: 'forward', country: 'Nigeria' },
-    { name: 'Rashidi Yekini', position: 'forward', country: 'Nigeria' }
+    { name: 'Victor Osimhen', position: 'Forward' },
+    { name: 'Jay-Jay Okocha', position: 'Midfielder' },
+    { name: 'Asisat Oshoala', position: 'Forward' },
+    { name: 'Nwankwo Kanu', position: 'Forward' },
+    { name: 'Wilfred Ndidi', position: 'Midfielder' },
+    { name: 'Alex Iwobi', position: 'Midfielder' },
+    { name: 'Ademola Lookman', position: 'Forward' },
+    { name: 'Rashidi Yekini', position: 'Forward' }
 ];
 
-// FILTER PLAYERS USING ARRAY FILTER METHOD
+// FILTER PLAYERS
 function filterPlayers(players, category) {
-    if (category === 'all') {
+    if (category === 'All') {
         return players;
     }
 
     return players.filter((player) => player.position === category);
 }
 
-// PLAYER FILTER BUTTONS
-const filterButtons = document.querySelectorAll('.filter-button');
-const playerCards = document.querySelectorAll('.profile-card');
+// PLAYER FILTER SELECT
+const positionFilter = document.querySelector('#position-filter');
+const playerCards = document.querySelectorAll('.player-card');
+const playerCount = document.querySelector('#player-count');
+const emptyState = document.querySelector('#empty-state');
 
-filterButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-        const selectedCategory = button.dataset.filter;
+function updatePlayerDisplay(category) {
+    const filteredPlayers = filterPlayers(featuredPlayers, category);
+    let visibleCount = 0;
 
-        filterButtons.forEach((filterButton) => {
-            filterButton.classList.remove('active');
-        });
+    playerCards.forEach((card) => {
+        const playerName = card.querySelector('h2')?.textContent.trim();
 
-        button.classList.add('active');
-
-        const filteredPlayers = filterPlayers(
-            featuredPlayers,
-            selectedCategory
+        const shouldShow = filteredPlayers.some(
+            (player) => player.name === playerName
         );
 
-        playerCards.forEach((card) => {
-            const playerName = card.querySelector('h2')?.textContent.trim();
+        card.hidden = !shouldShow;
 
-            const shouldShow = filteredPlayers.some(
-                (player) => player.name === playerName
-            );
-
-            card.classList.toggle('hidden', !shouldShow);
-        });
+        if (shouldShow) {
+            visibleCount++;
+        }
     });
-});
+
+    if (playerCount) {
+        playerCount.textContent =
+            `${visibleCount} player${visibleCount === 1 ? '' : 's'} displayed`;
+    }
+
+    if (emptyState) {
+        emptyState.hidden = visibleCount !== 0;
+    }
+}
+
+if (positionFilter) {
+    positionFilter.addEventListener('change', () => {
+        updatePlayerDisplay(positionFilter.value);
+    });
+
+    updatePlayerDisplay(positionFilter.value);
+}
 
 // FAN SUBMISSIONS
 const fanForm = document.querySelector('#fan-form');
@@ -105,7 +119,7 @@ function displayFanSubmissions() {
 
     if (fanCount) {
         if (submissions.length === 0) {
-            fanCount.textContent = `No fan submissions yet.`;
+            fanCount.textContent = 'No fan submissions yet.';
         } else {
             const latestFan = submissions[submissions.length - 1];
 
@@ -121,14 +135,18 @@ if (fanForm) {
     fanForm.addEventListener('submit', (event) => {
         event.preventDefault();
 
-        const fanName = document.querySelector('#fan-name').value.trim();
+        const fanName =
+            document.querySelector('#fan-name')?.value.trim() || '';
+
         const favouritePlayer =
-            document.querySelector('#favourite-player').value;
-        const fanReason = document.querySelector('#fan-reason').value.trim();
+            document.querySelector('#favourite-player')?.value || '';
+
+        const fanReason =
+            document.querySelector('#fan-reason')?.value.trim() || '';
 
         if (!fanName || !favouritePlayer || !fanReason) {
             if (formMessage) {
-                formMessage.textContent = `Please complete all fields.`;
+                formMessage.textContent = 'Please complete all fields.';
             }
             return;
         }
@@ -141,7 +159,6 @@ if (fanForm) {
         };
 
         const submissions = getFanSubmissions();
-
         submissions.push(newSubmission);
 
         try {
@@ -157,11 +174,12 @@ if (fanForm) {
         } catch (error) {
             if (formMessage) {
                 formMessage.textContent =
-                    `Your submission could not be saved. Please try again.`;
+                    'Your submission could not be saved. Please try again.';
             }
         }
     });
 }
 
-// SHOW SAVED SUBMISSIONS WHEN THE PAGE LOADS
+// DISPLAY SAVED SUBMISSIONS WHEN THE PAGE LOADS
 displayFanSubmissions();
+
