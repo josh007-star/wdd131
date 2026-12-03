@@ -1,5 +1,6 @@
 
 
+
 /* =========================================
    NIGERIAN FOOTBALL HUB
    Main JavaScript
@@ -14,6 +15,10 @@ if (menuButton && navigation) {
         const isOpen = navigation.classList.toggle('open');
 
         menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute(
+            'aria-label',
+            isOpen ? 'Close navigation' : 'Open navigation'
+        );
         menuButton.textContent = isOpen ? '✕' : '☰';
     });
 }
@@ -37,12 +42,12 @@ if (lastModified) {
 const featuredPlayers = [
     { name: 'Victor Osimhen', position: 'Forward' },
     { name: 'Jay-Jay Okocha', position: 'Midfielder' },
-    { name: 'Asisat Oshoala', position: 'Forward' },
     { name: 'Nwankwo Kanu', position: 'Forward' },
     { name: 'Wilfred Ndidi', position: 'Midfielder' },
+    { name: 'William Troost-Ekong', position: 'Defender' },
+    { name: 'Asisat Oshoala', position: 'Forward' },
     { name: 'Alex Iwobi', position: 'Midfielder' },
-    { name: 'Ademola Lookman', position: 'Forward' },
-    { name: 'Rashidi Yekini', position: 'Forward' }
+    { name: 'Ademola Lookman', position: 'Forward' }
 ];
 
 // FILTER PLAYERS
@@ -64,12 +69,13 @@ const playerCards = document.querySelectorAll('.player-card');
 const playerCount = document.querySelector('#player-count');
 const emptyState = document.querySelector('#empty-state');
 
+// UPDATE PLAYER DISPLAY
 function updatePlayerDisplay(category) {
     const filteredPlayers = filterPlayers(featuredPlayers, category);
     let visibleCount = 0;
 
     playerCards.forEach((card) => {
-        const playerName = card.querySelector('h2')?.textContent.trim();
+        const playerName = card.querySelector('h3')?.textContent.trim();
 
         const shouldShow = filteredPlayers.some(
             (player) => player.name === playerName
@@ -92,6 +98,7 @@ function updatePlayerDisplay(category) {
     }
 }
 
+// LISTEN FOR FILTER CHANGES
 if (positionFilter) {
     positionFilter.addEventListener('change', () => {
         updatePlayerDisplay(positionFilter.value);
@@ -166,7 +173,10 @@ if (fanForm) {
         submissions.push(newSubmission);
 
         try {
-            localStorage.setItem(storageKey, JSON.stringify(submissions));
+            localStorage.setItem(
+                storageKey,
+                JSON.stringify(submissions)
+            );
 
             if (formMessage) {
                 formMessage.textContent =
@@ -175,6 +185,7 @@ if (fanForm) {
 
             fanForm.reset();
             displayFanSubmissions();
+
         } catch (error) {
             if (formMessage) {
                 formMessage.textContent =
