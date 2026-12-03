@@ -47,11 +47,15 @@ const featuredPlayers = [
 
 // FILTER PLAYERS
 function filterPlayers(players, category) {
-    if (category === 'All') {
+    const selectedCategory = category.toLowerCase();
+
+    if (selectedCategory === 'all') {
         return players;
     }
 
-    return players.filter((player) => player.position === category);
+    return players.filter(
+        (player) => player.position.toLowerCase() === selectedCategory
+    );
 }
 
 // PLAYER FILTER SELECT
