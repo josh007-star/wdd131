@@ -1,152 +1,165 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore notable Nigerian footballers from different generations, including their positions and contributions to the game.">
-  <meta name="author" content="Joshua Salami">
-  <meta name="theme-color" content="#063b2b">
-  <title>Nigerian Football Hub | Players</title>
-  <link rel="icon" href="images/nigeria-crest.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles/style.css">
-  <script src="scripts/main.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore notable Nigerian footballers from different generations, including their positions and contributions to the game.">
+    <meta name="author" content="Joshua Salami">
+    <meta name="theme-color" content="#063b2b">
+    <title>Nigerian Football Hub | Players</title>
+
+    <link rel="icon" href="images/nigeria-crest.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/main.js" defer></script>
 </head>
+
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Nigerian Football Hub home">
-        <img src="images/nigeria-crest.svg" alt="" width="42" height="42">
-        <span>Nigerian <strong>Football Hub</strong></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="players.html" aria-current="page">Players</a>
-        <a href="achievements.html">Achievements</a>
-      </nav>
-    </div>
-  </header>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <main id="main-content">
-    <section class="page-hero players-hero">
-      <div class="page-hero-inner">
-        <p class="eyebrow">The talent behind the shirt</p>
-        <h1>Meet Nigerian football stars</h1>
-        <p>From creative midfielders to powerful strikers and inspiring leaders, these players have helped shape the story of Nigerian football.</p>
-      </div>
-    </section>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Nigerian Football Hub home">
+                <img src="images/nigeria-crest.svg" alt="Nigerian Football Hub crest" width="42" height="42">
+                <span>Nigerian <strong>Football Hub</strong></span>
+            </a>
 
-    <section class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Player directory</p>
-        <h2>Different generations, one passion</h2>
-        <p>Use the filters to explore players by their main position. The selection is a short introduction, not a complete list of Nigerian football talent.</p>
-      </div>
-      <div class="filter-bar" aria-label="Filter players by position">
-        <label for="position-filter">Filter by position</label>
-        <select id="position-filter">
-          <option value="all">All positions</option>
-          <option value="Forward">Forwards</option>
-          <option value="Midfielder">Midfielders</option>
-          <option value="Defender">Defenders</option>
-        </select>
-        <p id="player-count" class="result-count" aria-live="polite">Showing all players</p>
-      </div>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
 
-      <div class="player-grid" id="player-grid">
-        <article class="player-card" data-position="Forward">
-          <div class="player-number">09</div>
-          <div class="player-symbol" aria-hidden="true">⚽</div>
-          <div class="player-card-content">
-            <p class="player-position">Forward · Modern era</p>
-            <h3>Victor Osimhen</h3>
-            <p>A powerful striker known for his movement, aerial ability and determination in front of goal. He became a central figure for the Super Eagles in the modern era.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Midfielder">
-          <div class="player-number">10</div>
-          <div class="player-symbol" aria-hidden="true">🎯</div>
-          <div class="player-card-content">
-            <p class="player-position">Attacking midfielder · Legend</p>
-            <h3>Jay-Jay Okocha</h3>
-            <p>Remembered for close control, creativity and entertaining skills, Okocha became one of Nigeria's most recognisable football exports.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Forward">
-          <div class="player-number">KAN</div>
-          <div class="player-symbol" aria-hidden="true">🏅</div>
-          <div class="player-card-content">
-            <p class="player-position">Forward · Legend</p>
-            <h3>Nwankwo Kanu</h3>
-            <p>A graceful forward and key member of Nigeria's 1996 Olympic gold-medal team. He was known for technique, intelligence and important goals.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Midfielder">
-          <div class="player-number">04</div>
-          <div class="player-symbol" aria-hidden="true">🧠</div>
-          <div class="player-card-content">
-            <p class="player-position">Midfielder · Modern era</p>
-            <h3>Wilfred Ndidi</h3>
-            <p>A hardworking defensive midfielder recognised for tackling, reading danger and protecting the defence for club and country.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Defender">
-          <div class="player-number">05</div>
-          <div class="player-symbol" aria-hidden="true">🛡️</div>
-          <div class="player-card-content">
-            <p class="player-position">Defender · Modern era</p>
-            <h3>William Troost-Ekong</h3>
-            <p>A centre-back and leader who has captained Nigeria. His defensive work and leadership were important during the team's run to the 2023 AFCON final.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Forward">
-          <div class="player-number">09</div>
-          <div class="player-symbol" aria-hidden="true">🌟</div>
-          <div class="player-card-content">
-            <p class="player-position">Forward · Women's football</p>
-            <h3>Asisat Oshoala</h3>
-            <p>One of Nigeria's most celebrated women's players, Oshoala has represented the Super Falcons at major international tournaments and enjoyed success at club level.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Midfielder">
-          <div class="player-number">17</div>
-          <div class="player-symbol" aria-hidden="true">⚡</div>
-          <div class="player-card-content">
-            <p class="player-position">Midfielder · Modern era</p>
-            <h3>Alex Iwobi</h3>
-            <p>A versatile attacking player whose movement, passing and ability to connect midfield with attack have made him a regular part of Nigeria's setup.</p>
-          </div>
-        </article>
-        <article class="player-card" data-position="Forward">
-          <div class="player-number">11</div>
-          <div class="player-symbol" aria-hidden="true">🔥</div>
-          <div class="player-card-content">
-            <p class="player-position">Forward · Modern era</p>
-            <h3>Ademola Lookman</h3>
-            <p>An attacking player known for pace and direct dribbling. He was named Player of the Tournament at the 2024 CAF Africa Cup of Nations.</p>
-          </div>
-        </article>
-      </div>
-      <p class="empty-state" id="empty-state" hidden>No players match this position. Choose another filter.</p>
-    </section>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a class="active" href="players.html" aria-current="page">Players</a>
+                <a href="achievements.html">Achievements</a>
+            </nav>
+        </div>
+    </header>
 
-    <section class="section quote-section">
-      <p class="eyebrow">More than individual talent</p>
-      <h2>Great teams are built together.</h2>
-      <p>Every generation adds a new chapter. The next Nigerian football star may be playing on a school field or local pitch today.</p>
-      <a class="button button-primary" href="achievements.html">Explore Nigerian achievements</a>
-    </section>
-  </main>
+    <main id="main-content">
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>© <span id="current-year"></span> Nigerian Football Hub | Created by Joshua Salami</p>
-      <div class="footer-links">
-        <a href="references.html">References</a>
-        <a href="#main-content">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
+        <section class="page-hero players-hero">
+            <div class="page-hero-inner">
+                <p class="eyebrow">The talent behind the shirt</p>
+                <h1>Meet Nigerian football stars</h1>
+                <p>From creative midfielders to powerful strikers and inspiring leaders, these players have helped shape the story of Nigerian football.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Player directory</p>
+                <h2>Different generations, one passion</h2>
+                <p>Use the filters to explore players by their main position. The selection is a short introduction, not a complete list of Nigerian football talent.</p>
+            </div>
+
+            <div class="filter-bar" aria-label="Filter players by position">
+                <label for="position-filter">Filter by position</label>
+
+                <select id="position-filter">
+                    <option value="all">All positions</option>
+                    <option value="Forward">Forwards</option>
+                    <option value="Midfielder">Midfielders</option>
+                    <option value="Defender">Defenders</option>
+                </select>
+
+                <p id="player-count" class="result-count" aria-live="polite">Showing all players</p>
+            </div>
+
+            <div class="player-grid" id="player-grid">
+
+                <article class="player-card" data-position="Forward">
+                    <img src="images/victor-osimhen.webp" alt="Victor Osimhen, Nigerian football striker" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Forward · Modern era</p>
+                        <h3>Victor Osimhen</h3>
+                        <p>A powerful striker known for his movement, aerial ability and determination in front of goal. He became a central figure for the Super Eagles in the modern era.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Midfielder">
+                    <img src="images/jay-jay-okocha.webp" alt="Jay-Jay Okocha, Nigerian football legend" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Attacking midfielder · Legend</p>
+                        <h3>Jay-Jay Okocha</h3>
+                        <p>Remembered for close control, creativity and entertaining skills, Okocha became one of Nigeria's most recognisable football exports.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Forward">
+                    <img src="images/nwankwo-kanu.webp" alt="Nwankwo Kanu, Nigerian football legend" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Forward · Legend</p>
+                        <h3>Nwankwo Kanu</h3>
+                        <p>A graceful forward and key member of Nigeria's 1996 Olympic gold-medal team. He was known for technique, intelligence and important goals.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Midfielder">
+                    <img src="images/wilfred-ndidi.webp" alt="Wilfred Ndidi, Nigerian defensive midfielder" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Midfielder · Modern era</p>
+                        <h3>Wilfred Ndidi</h3>
+                        <p>A hardworking defensive midfielder recognised for tackling, reading danger and protecting the defence for club and country.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Defender">
+                    <div class="player-symbol" aria-hidden="true">🛡️</div>
+                    <div class="player-card-content">
+                        <p class="player-position">Defender · Modern era</p>
+                        <h3>William Troost-Ekong</h3>
+                        <p>A centre-back and leader who has captained Nigeria. His defensive work and leadership were important during the team's run to the 2023 AFCON final.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Forward">
+                    <img src="images/asisat-oshoala.webp" alt="Asisat Oshoala, Nigerian women's football star" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Forward · Women's football</p>
+                        <h3>Asisat Oshoala</h3>
+                        <p>One of Nigeria's most celebrated women's players, Oshoala has represented the Super Falcons at major international tournaments and enjoyed success at club level.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Midfielder">
+                    <img src="images/alex-iwobi.webp" alt="Alex Iwobi, Nigerian football midfielder" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Midfielder · Modern era</p>
+                        <h3>Alex Iwobi</h3>
+                        <p>A versatile attacking player whose movement, passing and ability to connect midfield with attack have made him a regular part of Nigeria's setup.</p>
+                    </div>
+                </article>
+
+                <article class="player-card" data-position="Forward">
+                    <img src="images/ademola-lookman.webp" alt="Ademola Lookman, Nigerian football forward" width="400" height="400" loading="lazy">
+                    <div class="player-card-content">
+                        <p class="player-position">Forward · Modern era</p>
+                        <h3>Ademola Lookman</h3>
+                        <p>An attacking player known for pace and direct dribbling. He was named Player of the Tournament at the 2024 CAF Africa Cup of Nations.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="empty-state" id="empty-state" hidden>No players match this position. Choose another filter.</p>
+        </section>
+
+        <section class="section quote-section">
+            <p class="eyebrow">More than individual talent</p>
+            <h2>Great teams are built together.</h2>
+            <p>Every generation adds a new chapter. The next Nigerian football star may be playing on a school field or local pitch today.</p>
+            <a class="button button-primary" href="achievements.html">Explore Nigerian achievements</a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© <span id="current-year"></span> Nigerian Football Hub | Created by Joshua Salami</p>
+            <div class="footer-links">
+                <a href="references.html">References</a>
+                <a href="#main-content">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
